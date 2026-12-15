@@ -1,0 +1,14 @@
+LibraBooks - Enterprise Library Management System
+Copyright (c) 2026 [Vendor / Author Name]. All Rights Reserved.
+
+COMMERCIAL SOFTWARE LICENSE (SINGLE-SITE DEPLOYMENT)
+1. Grant of License: Upon valid transfer or purchase, Licensee is granted a
+   non-exclusive, non-transferable license to install and run LibraBooks on
+   workstations owned or controlled by Licensee for internal library operations.
+2. Restrictions: Licensee may not redistribute, sublicense, resell, or publish
+   the software or its source code as a standalone competing product without
+   prior written permission from the Licensor.
+3. Data Ownership: All catalog, student, circulation, and audit records stored
+   under the data/, logs/, and exports/ directories belong solely to Licensee.
+4. Warranty Disclaimer: This software is provided "AS IS" without warranty of
+   any kind, express or implied, except as agreed separately in writing.

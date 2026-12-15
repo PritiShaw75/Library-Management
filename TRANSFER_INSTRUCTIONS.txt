@@ -1,0 +1,44 @@
+========================================================================
+  LibraBooks v1.0.0 - Customer Transfer & Quick-Start Guide
+========================================================================
+
+1. PREREQUISITES
+   - Java JDK 17 or newer (JDK 21 LTS recommended).
+   - Verify Java is installed: open terminal and run `java -version`.
+
+2. INSTALLATION (ZERO EXTERNAL DEPENDENCIES)
+   - Extract `LibraBooks-v1.0.0.zip` to any folder (e.g., `C:\LibraBooks`).
+   - Do NOT delete `out\main\` or `src\`.
+
+3. LAUNCHING THE APPLICATION
+   [Windows - Web Storefront Portal (Amazon-style UI)]
+     Double-click:  start-web.bat
+     Or terminal:   powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\start-web.ps1 -OpenBrowser
+     Then open:     http://127.0.0.1:8080
+
+   [Windows - Terminal CLI Mode]
+     Double-click:  start.bat
+
+   [Any Java IDE (IntelliJ / Eclipse / VS Code)]
+     Run:           com.library.app.Main (no arguments needed)
+     On startup, LibraBooks checks for missing runtime folders/files and
+     prompts once to create and initialize them automatically, then lets
+     you pick Web Portal (1) or Terminal CLI (2).
+
+   [macOS / Linux]
+     Web Portal:    sh ./start-web.sh
+     Terminal CLI:  sh ./start.sh
+
+4. FIRST-TIME SETUP
+   - On first launch, create your Administrator account (password must be
+     10+ characters with uppercase, lowercase, digit, and special character).
+   - Choose whether to preload 6 sample engineering books and 3 students.
+   - Use "Forgot Password?" or "Create ID" on the login screen anytime to
+     reset credentials or register staff via local one-time codes saved in
+     `data/recovery-code.txt` and printed in the server terminal.
+
+5. BACKUP & MIGRATION
+   - To move your library database to another computer, back up the entire
+     `data\` folder (including `.integrity.key`, `*.json`, and `*.hmac`).
+   - Never edit `data\*.json` files manually; HMAC-SHA256 verification will
+     reject external tampering to protect data integrity.

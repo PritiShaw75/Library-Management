@@ -1,0 +1,8 @@
+out/
+dist/
+data/
+logs/
+exports/
+*.class
+*.tmp
+0.26.0
